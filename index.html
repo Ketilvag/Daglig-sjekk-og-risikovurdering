@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+
+<html lang="no">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daglig Sjekkliste – Verdalskrana</title>
+<style>
+        body {
+            background-color: #1e1e1e;
+            color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            font-size: 1.2em;
+        }
+        h1, h2 {
+            color: #ffd700;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input[type="text"], input[type="date"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            font-size: 1em;
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 5px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .checkbox-group label {
+            margin-left: 10px;
+            display: inline-block;
+        }
+        .checkbox-group input[type="checkbox"] {
+            transform: scale(1.5);
+            margin-right: 10px;
+        }
+    </style>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><style>
+body {
+    background-color: black;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+input[type="checkbox"] {
+    transform: scale(1.2);
+}
+@media (max-width: 600px) {
+    body {
+        font-size: 18px;
+    }
+}
+</style></head>
+<body>
+<h1>Daglig Sjekkliste – Verdalskrana</h1>
+<div class="section">
+<label for="maskin">Maskin:</label>
+<select id="maskin" name="maskin">
+<option value="100tonner">100tonner</option>
+<option value="90tonner">90tonner</option>
+<option value="KB1">KB1</option>
+<option value="KB2">KB2</option>
+<option value="Semi">Semi</option>
+<option value="Maeda305">Maeda305</option>
+<option value="Jekko650">Jekko650</option>
+</select>
+<label for="navn">Navn:</label>
+<input id="navn" name="navn" type="text"/>
+<label for="arbeid">Arbeid:</label>
+<input id="arbeid" name="arbeid" type="text"/>
+<label for="dato">Dato:</label>
+<input id="dato" name="dato" type="date"/>
+</div>
+<div class="section checkbox-group">
+<h2>Visuell inspeksjon og væskenivåer</h2>
+<label><input type="checkbox"/> Se etter lekkasjer, skader og mangler</label>
+<label><input type="checkbox"/> Sjekk dieselnivå</label>
+<label><input type="checkbox"/> Sjekk kjølevæskenivå</label>
+<label><input type="checkbox"/> Sjekk oljenivå motor</label>
+<label><input type="checkbox"/> Sjekk oljenivå girkasse (hvis peilepinne)</label>
+<label><input type="checkbox"/> Sjekk oljenivå i hydraulikktank</label>
+<label><input type="checkbox"/> Lad maskinen ved anledning</label>
+<label><input type="checkbox"/> Sjekk radiator visuelt</label>
+<label><input type="checkbox"/> Sjekk batterier – væskenivå – korrosjon</label>
+<label><input type="checkbox"/> Poler ukentlig</label>
+</div>
+<div class="section checkbox-group">
+<h2>Belter/hjul</h2>
+<label><input type="checkbox"/> Inspiser belter, dekk, felger og hjulbolter</label>
+</div>
+<div class="section checkbox-group">
+<h2>Elektrisk</h2>
+<label><input type="checkbox"/> Sjekk lys</label>
+<label><input type="checkbox"/> Sjekk varselhorn</label>
+<label><input type="checkbox"/> Sjekk brannslukker</label>
+<label><input type="checkbox"/> Sjekk førstehjelpsutstyr</label>
+</div>
+<div class="section checkbox-group">
+<h2>Sikkerhet</h2>
+<label><input type="checkbox"/> Sjekk sikkerhetsbelte</label>
+<label><input type="checkbox"/> Før- og etterbrukskontroll av redskap</label>
+<label><input type="checkbox"/> Sjekk smørepunkter</label>
+<label><input type="checkbox"/> Rengjøring</label>
+</div>
+<div class="section checkbox-group">
+<h2>Funksjonstest</h2>
+<label><input type="checkbox"/> Er maskinen ren?</label>
+<label><input type="checkbox"/> Funksjonstest styring og løfteinnretninger</label>
+<label><input type="checkbox"/> Funksjonstest spaker, sving ekstrautstyr</label>
+<label><input type="checkbox"/> Er alle involverte kjent med arbeidsoppgavene/ansvar?</label>
+</div>
+<div class="section checkbox-group">
+<h2>Risikovurdering</h2>
+<label><input type="checkbox"/> Er risikoen i arbeidsoperasjonen akseptabel?</label>
+<label><input type="checkbox"/> Har involverte riktig kompetanse?</label>
+<label><input type="checkbox"/> Er arbeidsmiljøet vurdert (støy, støv, vibrasjoner)?</label>
+<label><input type="checkbox"/> Brukes nødvendig verneutstyr (hjelm, vest, hansker, vernesko)?</label>
+<label><input type="checkbox"/> Er det tilstedeværelse av farer (fall, klemfare, strøm, varme)?</label>
+<label><input type="checkbox"/> Er det behov for ekstra tiltak (Sikker Jobb Analyse)?</label>
+</div>
+<div class="section checkbox-group">
+<h2>Annet</h2>
+<label><input type="checkbox"/> Skader/mangler</label>
+</div>
+<div class="section">
+<h2>Merknader</h2>
+<label for="merknader">Skriv inn kommentarer eller observasjoner:</label>
+<textarea id="merknader" name="merknader" rows="5"></textarea>
+</div>
+</body>
+</html>
